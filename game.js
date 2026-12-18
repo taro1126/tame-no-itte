@@ -1606,7 +1606,7 @@ function showOpening(){
  root.innerHTML='<section class="opening-screen title-screen" aria-labelledby="opening-title">'+
   '<button type="button" class="opening-audio" data-game-audio aria-label="ゲーム全体の音" aria-pressed="false">音 OFF</button>'+
   '<div class="opening-content"><span class="opening-blades"><img class="opening-emblem opening-brand" src="assets/ui/title-brand.webp" width="750" height="500" alt=""></span>'+
-  '<h1 id="opening-title" class="grimoire-wordmark"><span>気刃決闘</span></h1><p class="opening-reading" aria-hidden="true">きじんけっとう</p>'+
+  '<h1 id="opening-title" class="grimoire-wordmark"><span>ための一手</span></h1><p class="opening-reading" aria-hidden="true">ためのいって</p>'+
   '<div class="opening-rule" aria-hidden="true"></div><p class="opening-motto">ためるか、守るか、斬り込むか。</p>'+
   '<button type="button" class="opening-start" data-opening-start>冒険をはじめる <span class="arrow" aria-hidden="true">›</span></button></div></section>';
 }
